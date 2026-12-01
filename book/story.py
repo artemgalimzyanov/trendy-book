@@ -83,6 +83,14 @@ def notes_path(chapter: int, data_dir: Path = DATA_DIR) -> Path:
     return data_dir / ("notes-rehearsal.md" if chapter == REHEARSAL else "notes.md")
 
 
+CAST_PATH = DATA_DIR / "cast.md"
+
+
+def load_cast(path: Path = CAST_PATH) -> str:
+    """The author's fixed cast and setting: sent to the writer every day, never rewritten by it."""
+    return path.read_text().strip() if path.exists() else ""
+
+
 def load_notes(chapter: int, data_dir: Path = DATA_DIR) -> str:
     path = notes_path(chapter, data_dir)
     return path.read_text().strip() if path.exists() else ""

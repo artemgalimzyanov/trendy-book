@@ -105,11 +105,11 @@ def cmd_write(args) -> int:
         print("The book is complete.")
         return 1
     topics = _split_trends(args.trends)
-    book, notes = story.load(), story.load_notes(chapter)
+    book, notes, cast = story.load(), story.load_notes(chapter), story.load_cast()
     if args.context:
         print("=== SYSTEM\n" + writer.system_prompt(run_date, len(topics)))
-        print("\n=== USER\n" + writer.build_context(book, notes, run_date, topics) + "\n")
-    result = writer.write_day(book, notes, run_date, topics, dry_run=args.dry_run)
+        print("\n=== USER\n" + writer.build_context(book, notes, run_date, topics, cast) + "\n")
+    result = writer.write_day(book, notes, run_date, topics, dry_run=args.dry_run, cast=cast)
     for a in result["attempts"][:-1]:
         print(f"[{a['writer']} attempt {a['attempt']}] {a.get('error') or '; '.join(a.get('problems', []))}")
     print(f"{run_date}  chapter {chapter}, day {dates.day_of_chapter(run_date)}  ({result['writer']})")

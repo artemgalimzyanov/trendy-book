@@ -175,3 +175,13 @@ def test_context_after_the_end_is_an_error():
 def test_system_prompt_carries_the_arc_hint():
     assert "Today's arc: This is the final sentence of the novel." in writer.system_prompt("2027-12-31")
     assert '{"keywords": [5 keywords, in topic order]' in writer.system_prompt("2027-03-03")
+
+
+def test_cast_is_sent_first_and_marked_fixed():
+    context = writer.build_context(story.empty_story(), "they argued", "2027-01-05", TRENDS, cast="Saskia, 31.")
+    assert context.startswith("CAST (fixed by the author)\nSaskia, 31.\n\nNOTES\nthey argued")
+    assert not writer.build_context(story.empty_story(), "", "2027-01-05", TRENDS).startswith("CAST")
+
+    provider = fake_provider("openai", GOOD)
+    writer.write_day(story.empty_story(), "", "2027-01-05", TRENDS, [provider], cast="Saskia, 31.")
+    assert "Saskia, 31." in provider.client.calls[0]["messages"][1]["content"]

@@ -102,12 +102,13 @@ def run(
 
     # 4. the sentence
     notes = story.load_notes(number, data_dir)
-    context = build_context(book, notes, run_date, trends)
+    cast = story.load_cast()
+    context = build_context(book, notes, run_date, trends, cast)
     (out / "context.txt").write_text(
         f"=== SYSTEM\n{system_prompt(run_date, len(trends))}\n\n=== USER\n{context}\n"
     )
     try:
-        written = write_day(book, notes, run_date, trends, providers=providers, dry_run=dry_run)
+        written = write_day(book, notes, run_date, trends, providers=providers, dry_run=dry_run, cast=cast)
     except Exception as exc:
         _write_json(out / "reply.json", {"error": str(exc)})
         raise

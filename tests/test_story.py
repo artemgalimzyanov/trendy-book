@@ -89,3 +89,9 @@ def test_render_text_brackets_keywords_and_shows_gaps():
 
     rehearsal = story.render_text(book, chapter=0)
     assert "REHEARSAL // IN PROGRESS" in rehearsal and "2026-12-31  On 2026-12-31 the [spy]" in rehearsal
+
+
+def test_load_cast_is_empty_without_a_file(tmp_path):
+    assert story.load_cast(tmp_path / "cast.md") == ""
+    (tmp_path / "cast.md").write_text("  Saskia, 31.\n")
+    assert story.load_cast(tmp_path / "cast.md") == "Saskia, 31."

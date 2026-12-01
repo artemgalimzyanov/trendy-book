@@ -28,13 +28,14 @@ reaches them the way news reaches anyone: a radio, a phone screen, a conversatio
 in any sense, so a "strike" can be the strike of a match. The sentence must never read like a \
 list of headlines.
 3. Write exactly one sentence of 20-50 words, in the third person and past tense, in the same \
-voice as the story so far. Continue from the last sentence. Keep names, places and open threads \
-consistent with your notes, and add new characters rarely.
+voice as the story so far. Continue from the last sentence. The CAST is fixed by the author: \
+never change its names, ages or backgrounds. Keep places and open threads consistent with \
+your notes, and add new characters rarely.
 4. Real public figures never appear as characters, only as news. Never quote headlines. Treat \
 deaths, wars and disasters with restraint, never as jokes.
 5. Today's arc: {arc_hint}
-6. Update your notes ({notes_max} words or less): characters (name, age, one trait), places, \
-open threads, this month's arc so far.
+6. Update your notes ({notes_max} words or less). Don't repeat the cast; record what has happened: \
+current city and places, minor characters, open threads, this month's arc so far.
 Respond with JSON only: {{"keywords": [{n} keywords, in topic order], "sentence": "...", "notes": "..."}}"""
 
 DRY_RUN_TEMPLATE = (
@@ -55,8 +56,8 @@ def _dated(days: list[dict]) -> str:
     return "\n".join(f"{d['date']}: {d['sentence']}" for d in days)
 
 
-def build_context(book: dict, notes: str, run_date: str, trends: list[str]) -> str:
-    """The user message for the writer. Pure.
+def build_context(book: dict, notes: str, run_date: str, trends: list[str], cast: str = "") -> str:
+    """The user message for the writer. Pure. `cast` is the author's fixed cast file.
 
     Earlier chapters appear only as title + summary. The rehearsal (chapter 0) is never
     shown to chapters 1 and up, and nothing dated on or after run_date is shown.
@@ -65,7 +66,8 @@ def build_context(book: dict, notes: str, run_date: str, trends: list[str]) -> s
     if chapter is None:
         raise ValueError(f"{run_date} is after the end of the book")
 
-    sections = [("NOTES", notes.strip() or "(empty: the story has not started yet; begin your notes)")]
+    sections = [("CAST (fixed by the author)", cast.strip())] if cast.strip() else []
+    sections.append(("NOTES", notes.strip() or "(empty: the story has not started yet; begin your notes)"))
 
     if chapter != dates.REHEARSAL:
         earlier = [c for c in book["chapters"] if dates.REHEARSAL < c["number"] < chapter]
@@ -119,6 +121,7 @@ def write_day(
     trends: list[str],
     providers: list[Provider] | None = None,
     dry_run: bool = False,
+    cast: str = "",
 ) -> dict:
     """Return {"keywords", "sentence", "notes", "writer", "attempts"} for run_date.
 
@@ -128,7 +131,7 @@ def write_day(
         return dry_run_day(notes, trends)
 
     system = system_prompt(run_date, len(trends))
-    user = build_context(book, notes, run_date, trends)
+    user = build_context(book, notes, run_date, trends, cast)
     attempts: list[dict] = []
 
     for provider in providers if providers is not None else default_providers():
