@@ -3,5 +3,26 @@
   "start": "2027-01-01",
   "end": "2027-12-31",
   "chapters": [],
-  "days": []
+  "days": [
+    {
+      "date": "2026-12-01",
+      "chapter": 0,
+      "trends": [
+        "Fort Hood execution pause",
+        "Spain rightward election shift",
+        "Rodrigo Duterte ICC trial",
+        "Kim Jong Un China visit",
+        "Lebanon arrests Syrian general"
+      ],
+      "keywords": [
+        "Fort Hood",
+        "Spain",
+        "Duterte",
+        "China",
+        "Lebanon"
+      ],
+      "sentence": "When Mara heard on the kitchen radio that Fort Hood had paused an execution, she muted it, watched the kettle tremble, and told Elias that Spain and China felt very far away until the news of Duterte and the arrests in Lebanon made the morning seem suddenly shared.",
+      "writer": "openai:gpt-5.4-mini"
+    }
+  ]
 }
