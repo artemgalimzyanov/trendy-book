@@ -23,6 +23,26 @@
       ],
       "sentence": "When Saskia heard on the kitchen radio that Fort Hood had paused an execution, she muted it, watched the kettle tremble, and told Tomás that Spain and China felt very far away until the news of Duterte and the arrests in Lebanon made the morning seem suddenly shared.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-02",
+      "chapter": 0,
+      "trends": [
+        "Warren Buffett dies aged 96",
+        "Kim Jong Un visits Beijing",
+        "Nvidia CEO China spy allegations",
+        "Israeli extremist attacks on churches",
+        "Duterte drug war trial"
+      ],
+      "keywords": [
+        "Buffett",
+        "Beijing",
+        "Nvidia",
+        "churches",
+        "Duterte"
+      ],
+      "sentence": "At the shared kitchen in Roma Norte, Zara left the film camera by the sugar and watched Atlas skim alerts about Buffett, Beijing, Nvidia, churches, and Duterte while the kettle clicked off and nobody in the room quite spoke.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
