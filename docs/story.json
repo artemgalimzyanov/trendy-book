@@ -43,6 +43,26 @@
       ],
       "sentence": "At the shared kitchen in Roma Norte, Zara left the film camera by the sugar and watched Atlas skim alerts about Buffett, Beijing, Nvidia, churches, and Duterte while the kettle clicked off and nobody in the room quite spoke.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-03",
+      "chapter": 0,
+      "trends": [
+        "Russia attacks Ukraine",
+        "Nepal flood death toll",
+        "Nidal Hasan execution",
+        "AR-15 rifle bans",
+        "Eisenkot move against Netanyahu"
+      ],
+      "keywords": [
+        "Russia",
+        "Nepal",
+        "Hasan",
+        "AR-15",
+        "Netanyahu"
+      ],
+      "sentence": "At the coworking sink, Zara rinsed her mug while Atlas scrolled past Russia and Nepal on his phone, then set it face down when Hasan and the AR-15 ban came up, as a guest at the next table muttered that Netanyahu was already moving again.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
