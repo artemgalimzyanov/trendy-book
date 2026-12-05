@@ -83,6 +83,26 @@
       ],
       "sentence": "By the sink, Zara dried the last cup while Atlas read about a Russian blast, González returning to Venezuela, Papua riots, the Choi conviction, and the Gambia election, and the radio kept hissing as if the morning itself were undecided.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-05",
+      "chapter": 0,
+      "trends": [
+        "Pakistan mine hostage attack",
+        "China tunnel fire deaths",
+        "Trump names Mike Waltz",
+        "US fighter jet downed near Hormuz",
+        "Russia nuclear center explosion"
+      ],
+      "keywords": [
+        "Pakistan",
+        "China",
+        "Mike Waltz",
+        "Hormuz",
+        "Russia"
+      ],
+      "sentence": "In the Roma Norte kitchen, Zara folded the newspaper’s thin insert while Atlas, half listening to the radio, noted Pakistan and China beside his cooling coffee, then looked up when Mike Waltz and the jet downed near Hormuz turned the guest at the next table quiet, as if Russia had moved nearer again.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
