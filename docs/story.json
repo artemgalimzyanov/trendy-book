@@ -103,6 +103,26 @@
       ],
       "sentence": "In the Roma Norte kitchen, Zara folded the newspaper’s thin insert while Atlas, half listening to the radio, noted Pakistan and China beside his cooling coffee, then looked up when Mike Waltz and the jet downed near Hormuz turned the guest at the next table quiet, as if Russia had moved nearer again.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-06",
+      "chapter": 0,
+      "trends": [
+        "Bondi Beach attack anniversary",
+        "Hamas military chief killed",
+        "Fort Hood attacker executed",
+        "Pakistan mine attack",
+        "China tunnel fire"
+      ],
+      "keywords": [
+        "Bondi Beach",
+        "Hamas",
+        "Fort Hood",
+        "Pakistan",
+        "China"
+      ],
+      "sentence": "The radio marked the Bondi Beach anniversary in a flat voice while Atlas checked that the kettle had not boiled dry, and Zara, hearing Hamas, Fort Hood, Pakistan, and China drift through the static, kept her hands on the counter as if steadiness could be borrowed.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
