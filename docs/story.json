@@ -123,6 +123,26 @@
       ],
       "sentence": "The radio marked the Bondi Beach anniversary in a flat voice while Atlas checked that the kettle had not boiled dry, and Zara, hearing Hamas, Fort Hood, Pakistan, and China drift through the static, kept her hands on the counter as if steadiness could be borrowed.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-07",
+      "chapter": 0,
+      "trends": [
+        "Eisenkot seeks Israel government",
+        "Nigeria declared Ebola-free",
+        "MH370 search resumes",
+        "Notre-Dame stained-glass windows",
+        "Tesla-SpaceX merger called off"
+      ],
+      "keywords": [
+        "Eisenkot",
+        "Ebola-free",
+        "MH370",
+        "Notre-Dame",
+        "Tesla-SpaceX"
+      ],
+      "sentence": "Atlas poured the coffee while Zara listened to the radio mention Eisenkot, Nigeria’s Ebola-free declaration, the resumption of the MH370 search, Notre-Dame’s stained-glass windows, and the Tesla-SpaceX merger called off, and the quiet guest kept reading as if the kitchen were the only stable country.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
