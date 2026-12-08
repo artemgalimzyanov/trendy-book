@@ -143,6 +143,26 @@
       ],
       "sentence": "Atlas poured the coffee while Zara listened to the radio mention Eisenkot, Nigeria’s Ebola-free declaration, the resumption of the MH370 search, Notre-Dame’s stained-glass windows, and the Tesla-SpaceX merger called off, and the quiet guest kept reading as if the kitchen were the only stable country.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-08",
+      "chapter": 0,
+      "trends": [
+        "Eisenkot bid to topple Netanyahu",
+        "Tesla and SpaceX merger collapse",
+        "MH370 search resumes in Malaysia",
+        "Notre-Dame stained glass windows",
+        "New York chef Liang Cai killing"
+      ],
+      "keywords": [
+        "Eisenkot",
+        "Tesla",
+        "MH370",
+        "Notre-Dame",
+        "Liang Cai"
+      ],
+      "sentence": "Atlas listened to the radio while Zara photographed the steam on the window, and the mention of Eisenkot, the failed Tesla merger, MH370, Notre-Dame’s windows, and Liang Cai passed through the kitchen like weather they could not yet name.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
