@@ -163,6 +163,26 @@
       ],
       "sentence": "Atlas listened to the radio while Zara photographed the steam on the window, and the mention of Eisenkot, the failed Tesla merger, MH370, Notre-Dame’s windows, and Liang Cai passed through the kitchen like weather they could not yet name.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-09",
+      "chapter": 0,
+      "trends": [
+        "AfD wins German state power",
+        "Nvidia chip diversion to China",
+        "Ethiopian athlete Frehiwot Gesese murder",
+        "Afghanistan-Pakistan border strikes",
+        "Ocasio-Cortez Senate run announcement"
+      ],
+      "keywords": [
+        "AfD",
+        "Nvidia",
+        "Frehiwot",
+        "strikes",
+        "Ocasio-Cortez"
+      ],
+      "sentence": "While Atlas rinsed the press pot, the radio folded AfD and Ocasio-Cortez into the morning noise, then moved on to Nvidia, Frehiwot, and the border strikes, and Zara said nothing until the kettle clicked off.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
