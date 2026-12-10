@@ -183,6 +183,26 @@
       ],
       "sentence": "While Atlas rinsed the press pot, the radio folded AfD and Ocasio-Cortez into the morning noise, then moved on to Nvidia, Frehiwot, and the border strikes, and Zara said nothing until the kettle clicked off.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-10",
+      "chapter": 0,
+      "trends": [
+        "Eisenkot coalition deal",
+        "AfD wins eastern Germany",
+        "Federal Reserve rate hike",
+        "Iran flu and gas shutdown",
+        "Houthi strike on Riyadh"
+      ],
+      "keywords": [
+        "Eisenkot",
+        "AfD",
+        "Federal Reserve",
+        "Iran",
+        "Riyadh"
+      ],
+      "sentence": "Atlas stirred the sugar into his coffee while Zara watched the quiet guest lift his eyes from the screen, and the radio moved from the Eisenkot coalition deal to AfD’s eastern Germany win, then on to the Federal Reserve, Iran’s flu and gas shutdown, and the Houthi strike on Riyadh.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
