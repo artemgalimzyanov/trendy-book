@@ -203,6 +203,26 @@
       ],
       "sentence": "Atlas stirred the sugar into his coffee while Zara watched the quiet guest lift his eyes from the screen, and the radio moved from the Eisenkot coalition deal to AfD’s eastern Germany win, then on to the Federal Reserve, Iran’s flu and gas shutdown, and the Houthi strike on Riyadh.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-11",
+      "chapter": 0,
+      "trends": [
+        "Israel's new Eisenkot government",
+        "Nvidia chip export controls",
+        "Canada foreign spy service",
+        "Russia-Ukraine war escalation",
+        "Eritrean UK visa ban"
+      ],
+      "keywords": [
+        "Eisenkot",
+        "Nvidia",
+        "spy",
+        "Russia",
+        "visa"
+      ],
+      "sentence": "Atlas set his cup beside Zara’s camera, and when the radio moved from Eisenkot to Nvidia, spy service rumors, Russia’s latest escalation, and an Eritrean visa ban, she smiled too late and asked who in the room was listening.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
