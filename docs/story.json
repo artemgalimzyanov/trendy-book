@@ -223,6 +223,26 @@
       ],
       "sentence": "Atlas set his cup beside Zara’s camera, and when the radio moved from Eisenkot to Nvidia, spy service rumors, Russia’s latest escalation, and an Eritrean visa ban, she smiled too late and asked who in the room was listening.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-12",
+      "chapter": 0,
+      "trends": [
+        "Ukraine holiday ceasefire",
+        "Milwaukee mosque shooting",
+        "Israeli government change",
+        "Kyiv car bomb attack",
+        "Ryanair data breach"
+      ],
+      "keywords": [
+        "Ukraine",
+        "mosque",
+        "government",
+        "Kyiv",
+        "Ryanair"
+      ],
+      "sentence": "Atlas lowered the radio after the word Ukraine, but Zara still heard mosque and Kyiv in the static, and when the guest at the next table glanced up at the government news, the Ryanair breach on Atlas’s phone made the room feel newly exposed.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
