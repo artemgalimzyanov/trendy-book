@@ -263,6 +263,26 @@
       ],
       "sentence": "Atlas left the radio low after the Serbian blast, and Zara watched the kettle shiver while the announcer moved from the Belgian government collapse to a holiday ceasefire in Ukraine, then Milwaukee and Catalan politics, as if disaster and hope had learned the same room.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-14",
+      "chapter": 0,
+      "trends": [
+        "Paul Martin dies aged 88",
+        "Serbia factory blast deaths",
+        "China northwest earthquake",
+        "Bondi Beach shooting anniversary",
+        "Canada and India trade deal"
+      ],
+      "keywords": [
+        "Paul Martin",
+        "blast",
+        "earthquake",
+        "Bondi Beach",
+        "trade deal"
+      ],
+      "sentence": "Atlas heard Paul Martin mentioned on the radio as Zara stared at the sugar jar, and when the guest at the next table finally spoke of the Serbia blast, the China earthquake, the Bondi Beach anniversary, and a trade deal, she realized silence could still be a warning.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
