@@ -283,6 +283,26 @@
       ],
       "sentence": "Atlas heard Paul Martin mentioned on the radio as Zara stared at the sugar jar, and when the guest at the next table finally spoke of the Serbia blast, the China earthquake, the Bondi Beach anniversary, and a trade deal, she realized silence could still be a warning.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-15",
+      "chapter": 0,
+      "trends": [
+        "G20 Ukraine war debate",
+        "China earthquake rescue",
+        "Israel October 7 inquiry",
+        "India coal mine blast",
+        "Morocco appoints Israel ambassador"
+      ],
+      "keywords": [
+        "G20",
+        "earthquake",
+        "October 7",
+        "coal mine",
+        "Morocco"
+      ],
+      "sentence": "Atlas kept the kettle from screaming over while the radio went on about the G20 debate, China earthquake rescue, the October 7 inquiry, an India coal mine blast, and Morocco appointing an Israel ambassador, and Zara noticed the guest had stopped pretending not to listen.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
