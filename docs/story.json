@@ -303,6 +303,26 @@
       ],
       "sentence": "Atlas kept the kettle from screaming over while the radio went on about the G20 debate, China earthquake rescue, the October 7 inquiry, an India coal mine blast, and Morocco appointing an Israel ambassador, and Zara noticed the guest had stopped pretending not to listen.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-16",
+      "chapter": 0,
+      "trends": [
+        "Russia-Ukraine prisoner exchange",
+        "G20 Trump Ukraine tensions",
+        "Venezuela political prisoner pardons",
+        "AfD remigration office",
+        "Tesla assisted driving approval"
+      ],
+      "keywords": [
+        "Russia",
+        "G20",
+        "Venezuela",
+        "AfD",
+        "Tesla"
+      ],
+      "sentence": "The radio kept low while Atlas washed the cups, and Zara noticed the guest lean closer at Russia, G20, Venezuela, AfD, and Tesla, as if the room itself had become an office for other people’s decisions.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
