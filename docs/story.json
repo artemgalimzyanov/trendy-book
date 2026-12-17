@@ -323,6 +323,26 @@
       ],
       "sentence": "The radio kept low while Atlas washed the cups, and Zara noticed the guest lean closer at Russia, G20, Venezuela, AfD, and Tesla, as if the room itself had become an office for other people’s decisions.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-17",
+      "chapter": 0,
+      "trends": [
+        "Sara Duterte impeachment",
+        "Epstein files veto",
+        "TikTok addictive design fine",
+        "Israel strike on UN peacekeepers",
+        "Ukraine war peace talks"
+      ],
+      "keywords": [
+        "Duterte",
+        "Epstein",
+        "TikTok",
+        "peacekeepers",
+        "Ukraine"
+      ],
+      "sentence": "When the radio mentioned Duterte again and Atlas saw the Epstein files veto on his phone beside the TikTok fine, the guest looked up at the news of peacekeepers and Ukraine as if the room had finally admitted his name.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
