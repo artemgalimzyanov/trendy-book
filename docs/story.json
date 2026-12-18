@@ -343,6 +343,26 @@
       ],
       "sentence": "When the radio mentioned Duterte again and Atlas saw the Epstein files veto on his phone beside the TikTok fine, the guest looked up at the news of peacekeepers and Ukraine as if the room had finally admitted his name.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-18",
+      "chapter": 0,
+      "trends": [
+        "Epstein files veto override",
+        "Ukraine strikes Crimean bridge",
+        "Bondi attack inquiry findings",
+        "Gaza police force deal",
+        "Sara Duterte impeachment conviction"
+      ],
+      "keywords": [
+        "Epstein",
+        "Ukraine",
+        "Bondi",
+        "Gaza",
+        "Duterte"
+      ],
+      "sentence": "Atlas left the radio on low, and while Zara watched the guest’s hand tighten at Epstein and Ukraine, the announcer’s mention of Bondi, Gaza, and Duterte made the kettle seem to listen too.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
