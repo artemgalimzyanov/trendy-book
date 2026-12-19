@@ -363,6 +363,26 @@
       ],
       "sentence": "Atlas left the radio on low, and while Zara watched the guest’s hand tighten at Epstein and Ukraine, the announcer’s mention of Bondi, Gaza, and Duterte made the kettle seem to listen too.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-19",
+      "chapter": 0,
+      "trends": [
+        "Luigi Mangione sentencing",
+        "Dune Part Three cancellation",
+        "Somali refugee deportation",
+        "Ukraine strikes Crimean bridge",
+        "US soldier convicted over Maduro bet"
+      ],
+      "keywords": [
+        "Mangione",
+        "Dune",
+        "Somali",
+        "Crimean",
+        "Maduro"
+      ],
+      "sentence": "Atlas was buttering toast when the radio moved from Mangione’s sentencing to the Dune cancellation, and Zara, hearing Somali deportation, Crimean bridge, and a US soldier convicted over Maduro, saw the guest smile once before looking away.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
