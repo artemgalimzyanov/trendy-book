@@ -383,6 +383,26 @@
       ],
       "sentence": "Atlas was buttering toast when the radio moved from Mangione’s sentencing to the Dune cancellation, and Zara, hearing Somali deportation, Crimean bridge, and a US soldier convicted over Maduro, saw the guest smile once before looking away.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-20",
+      "chapter": 0,
+      "trends": [
+        "Israel anti-government protests",
+        "Hezbollah rallies in Beirut",
+        "Australia Home Affairs cyberattack",
+        "Romania Black Sea drone attacks",
+        "Serbia factory explosion inquiry"
+      ],
+      "keywords": [
+        "protests",
+        "Beirut",
+        "cyberattack",
+        "Black Sea",
+        "inquiry"
+      ],
+      "sentence": "Atlas set the toast down as the radio moved from protests in Israel to a report on Hezbollah rallies in Beirut, and Zara, glancing at the guest, heard cyberattack, Black Sea, and inquiry land in the room like new reasons to stay quiet.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
