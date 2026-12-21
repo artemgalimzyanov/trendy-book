@@ -403,6 +403,26 @@
       ],
       "sentence": "Atlas set the toast down as the radio moved from protests in Israel to a report on Hezbollah rallies in Beirut, and Zara, glancing at the guest, heard cyberattack, Black Sea, and inquiry land in the room like new reasons to stay quiet.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-21",
+      "chapter": 0,
+      "trends": [
+        "Ukraine attacks Crimean Bridge",
+        "Ecuador deadly flash flooding",
+        "Serbia factory blast investigation",
+        "Mohamed Mounir dies aged 72",
+        "Lake Ontario renaming lawsuit"
+      ],
+      "keywords": [
+        "Crimean",
+        "Ecuador",
+        "Serbia",
+        "Mounir",
+        "Ontario"
+      ],
+      "sentence": "Atlas turned the radio up for a second as Ukraine and the Crimean bridge came through beside Ecuador flooding, the Serbia investigation, and Mounir’s death, and Zara watched the attentive guest finally close his laptop when the Ontario lawsuit was mentioned.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
