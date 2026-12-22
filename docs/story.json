@@ -423,6 +423,26 @@
       ],
       "sentence": "Atlas turned the radio up for a second as Ukraine and the Crimean bridge came through beside Ecuador flooding, the Serbia investigation, and Mounir’s death, and Zara watched the attentive guest finally close his laptop when the Ontario lawsuit was mentioned.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-22",
+      "chapter": 0,
+      "trends": [
+        "Serbia blast death toll",
+        "US chip export restrictions",
+        "Beirut port blast warrants",
+        "Iran retaliates over Iraq strike",
+        "Alexander the Great mosaic"
+      ],
+      "keywords": [
+        "Serbia",
+        "chip",
+        "warrants",
+        "Iran",
+        "mosaic"
+      ],
+      "sentence": "When the radio returned to the kitchen, the Serbia blast death toll, new chip export restrictions, warrants from Beirut, Iran’s retaliation over the Iraq strike, and a brief note about an Alexander the Great mosaic made Zara and Atlas fall silent long enough to hear the guest breathe.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
