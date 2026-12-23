@@ -443,6 +443,26 @@
       ],
       "sentence": "When the radio returned to the kitchen, the Serbia blast death toll, new chip export restrictions, warrants from Beirut, Iran’s retaliation over the Iraq strike, and a brief note about an Alexander the Great mosaic made Zara and Atlas fall silent long enough to hear the guest breathe.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-23",
+      "chapter": 0,
+      "trends": [
+        "Russia attacks Ukraine",
+        "Trump-Eisenkot Iran talks",
+        "Clint Eastwood dies",
+        "Kenya Ebola outbreak",
+        "SpaceX Starship catch"
+      ],
+      "keywords": [
+        "Russia",
+        "Iran",
+        "Eastwood",
+        "Kenya",
+        "Starship"
+      ],
+      "sentence": "Atlas reached for the kettle as the radio moved from Russia’s attacks on Ukraine to Trump-Eisenkot Iran talks, then, absurdly, to Eastwood’s death, Kenya’s Ebola outbreak, and the Starship catch, while Zara watched the guest’s face go still.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
