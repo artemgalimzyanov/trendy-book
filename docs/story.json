@@ -483,6 +483,26 @@
       ],
       "sentence": "Atlas poured the tea as the radio spoke of a Ukraine Christmas truce, a US-China trade truce, the Pakistan funeral bombing, Peru rescue efforts, and Catherine Pollard’s appointment, while Zara watched the guest’s brief smile fade into something like recognition.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-25",
+      "chapter": 0,
+      "trends": [
+        "Ukraine Christmas truce",
+        "Pakistan funeral bombing",
+        "US China trade truce",
+        "Storms disrupt US travel",
+        "Singapore bus driver shooting"
+      ],
+      "keywords": [
+        "Ukraine",
+        "Pakistan",
+        "China",
+        "storms",
+        "Singapore"
+      ],
+      "sentence": "On Christmas morning, the radio kept slipping between Ukraine and the Pakistan bombing, then the China trade truce and storms delaying flights, and Zara saw the attentive guest go pale at Singapore before Atlas quietly turned the kettle off.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
