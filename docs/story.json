@@ -543,6 +543,26 @@
       ],
       "sentence": "As Atlas rinsed the sugar spoon, the radio moved through Lebanon, protests for Netanyahu, the missile over Riyadh, a holiday stampede in Nigeria, and fresh strikes on Kyiv, and the guest finally stood, as if deciding whether to leave or speak.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-28",
+      "chapter": 0,
+      "trends": [
+        "US strikes on Cuba",
+        "Sheikh Hasina Bangladesh return",
+        "Serbia presidential election victory",
+        "Cameroon concert crush",
+        "Ukraine homegrown missile strike"
+      ],
+      "keywords": [
+        "strikes",
+        "Hasina",
+        "Serbia",
+        "concert",
+        "Ukraine"
+      ],
+      "sentence": "As Atlas set a fresh cup by the kettle, the radio moved through strikes on Cuba, Hasina’s return to Bangladesh, Serbia’s election victory, a concert crush in Cameroon, and a homegrown Ukraine missile strike, and the guest stood very still before reaching for his bag.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
