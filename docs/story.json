@@ -563,6 +563,26 @@
       ],
       "sentence": "As Atlas set a fresh cup by the kettle, the radio moved through strikes on Cuba, Hasina’s return to Bangladesh, Serbia’s election victory, a concert crush in Cameroon, and a homegrown Ukraine missile strike, and the guest stood very still before reaching for his bag.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-29",
+      "chapter": 0,
+      "trends": [
+        "US strikes on Cuba",
+        "Cameroon concert crush",
+        "Trump-China AI chip bill",
+        "Sheikh Hasina return attempt",
+        "Ukraine homegrown missile strike"
+      ],
+      "keywords": [
+        "Cuba",
+        "Cameroon",
+        "chip",
+        "Hasina",
+        "Ukraine"
+      ],
+      "sentence": "When the radio turned from Cuba to Cameroon, then to the chip bill, Hasina, and Ukraine, the guest picked up his bag, admitted he had been waiting for one last call, and asked for the door key he had borrowed yesterday.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
