@@ -583,6 +583,26 @@
       ],
       "sentence": "When the radio turned from Cuba to Cameroon, then to the chip bill, Hasina, and Ukraine, the guest picked up his bag, admitted he had been waiting for one last call, and asked for the door key he had borrowed yesterday.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2026-12-30",
+      "chapter": 0,
+      "trends": [
+        "US strikes on Cuba",
+        "Russia attacks Ukraine",
+        "Dune Part Three China release",
+        "Leverkusen building collapse",
+        "Google AI code theft"
+      ],
+      "keywords": [
+        "Cuba",
+        "Ukraine",
+        "China",
+        "Leverkusen",
+        "Google"
+      ],
+      "sentence": "Atlas listened for the caller that never came, then handed back the door key; by the time Zara heard about Cuba, Ukraine, China, Leverkusen, and Google on the radio, the guest had stepped into the corridor and left them with the cooling kettle and a room that finally felt their own.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
