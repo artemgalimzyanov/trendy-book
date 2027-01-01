@@ -1,0 +1,1 @@
+The story opened in Paris, in a short-term rental near their coworking routine. The first day arrived with world news on a muted screen and in passing alerts. No new characters yet. The month’s arc has begun with the couple settling into the city while keeping one eye on distant crises and the other on their own restlessness.

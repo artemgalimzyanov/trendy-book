@@ -630,6 +630,26 @@
       ],
       "sentence": "With the key back on its hook and the kettle quiet, Atlas rinsed the last cup while Zara listened to the radio mention Cuba, Iran, Kashmir, Ukraine, and Turkey, and for once the news seemed to pass through without leaving the room unsettled.",
       "writer": "openai:gpt-5.4-mini"
+    },
+    {
+      "date": "2027-01-01",
+      "chapter": 1,
+      "trends": [
+        "Israeli strikes on Gaza",
+        "Trump Cuba crackdown",
+        "Canada auto tariff hike",
+        "Russia-Ukraine New Year ceasefire",
+        "Kashmir avalanche disaster"
+      ],
+      "keywords": [
+        "Gaza",
+        "Cuba",
+        "tariff",
+        "ceasefire",
+        "avalanche"
+      ],
+      "sentence": "On New Year’s morning in their Paris rental, Zara watched a muted report about Gaza while Atlas skimmed news of a Cuba crackdown, a Canada tariff hike, a fragile Ukraine ceasefire, and an avalanche in Kashmir, and the apartment felt briefly smaller than their one-bag lives.",
+      "writer": "openai:gpt-5.4-mini"
     }
   ]
 }
